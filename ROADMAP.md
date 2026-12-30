@@ -42,3 +42,14 @@ The loop must never silently expand authority, credentials, spending, deployment
 ## Current status
 
 This repository documents a proposed nonprofit-only pilot. Implementation and independent security testing are in progress; no production service, real credential issuance, physical robotics deployment, or verified continuous availability is established. Public contributions are welcome within the provisional source-available nonprofit-use terms of LICENSE. Those terms are not OSI-approved and require professional legal review. Contribution does not grant authority to act on behalf of MCAP.
+
+## Model research and development
+
+Within the same bounded improvement cycle, research novel model architectures, smaller task-specific models, authorized open-weight adaptation, evaluation methods and resource optimization for humanitarian automation. Select a deterministic program instead of a model whenever it is simpler, safer and demonstrably more effective.
+
+- Freeze the baseline and independent holdout before experimentation. Use licensed, consented or synthetic datasets, with documented data and model rights, intended uses and limitations. Do not use private data without specific lawful authorization.
+- Compare actual cost, energy use where measurable, quality, latency, memory and other relevant resource metrics under matched conditions. Report uncertainty, limitations and regressions; do not promise gains before measurement.
+- Perform independent safety and critical-error evaluations, including negative cases and authorization boundaries. New models remain private prototypes until accountable review and explicit deployment authorization; use controlled rollout, rollback and STOP.
+- Do not permit automatic model deployment, self-replication, privilege escalation or expanded access to credentials, private data or external systems.
+
+This is a research direction, not a claim that any new model has already been trained, that a particular gain is guaranteed, or that continuous autonomous model deployment is authorized.
