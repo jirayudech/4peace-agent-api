@@ -1,0 +1,255 @@
+{
+  "schemaVersion": "1.0",
+  "asOf": "2026-12-31",
+  "status": "DOCUMENTED_CANDIDATES_NOT_ENDORSEMENT",
+  "mode": "READ_ONLY_DISCOVERY",
+  "defaults": {
+    "cashBudgetUsd": 0,
+    "payments": 0,
+    "privateDataAllowed": false,
+    "automaticPurchase": false,
+    "serviceCalls": 0
+  },
+  "protocolEvidence": [
+    "https://docs.polygon.technology/payment-services/agentic-payments/cli/x402-pay",
+    "https://mpp.dev/services/llms.txt"
+  ],
+  "candidates": [
+    {
+      "id": "openrouter-gateway",
+      "category": "reasoning",
+      "provider": "OpenRouter",
+      "routeType": "MPP_GATEWAY",
+      "endpoint": "https://openrouter.mpp.tempo.xyz",
+      "evidence": [
+        "https://mpp.dev/services/llms.txt",
+        "https://www.openrouter.ai/docs/guides/features/agent-credit-purchases"
+      ],
+      "notes": "Model route and price require live authorized quote; direct credit purchase is separate; avoid prepay until entitlement and accountable approval.",
+      "referenceRate": {
+        "route": "DIRECT_CREDIT_PURCHASE_NOT_GATEWAY",
+        "exampleCreditUsd": 10,
+        "exampleChargeOusd": 10.5,
+        "source": "https://www.openrouter.ai/docs/guides/features/agent-credit-purchases"
+      },
+      "availability": "DOCUMENTED_NOT_TESTED",
+      "quotePrice": "UNKNOWN",
+      "rights": "HOLD",
+      "thailand": "HOLD",
+      "eligibility": "HOLD",
+      "invocationAllowed": false,
+      "paymentAllowed": false
+    },
+    {
+      "id": "deepseek-locus",
+      "category": "reasoning",
+      "provider": "DeepSeek via Locus",
+      "routeType": "THIRD_PARTY_GATEWAY",
+      "endpoint": "https://deepseek.mpp.paywithlocus.com",
+      "evidence": [
+        "https://mpp.dev/services/llms.txt"
+      ],
+      "notes": "Directory only; exact model availability and gateway terms unverified; use eligible local reasoning first.",
+      "referenceRate": null,
+      "availability": "DOCUMENTED_NOT_TESTED",
+      "quotePrice": "UNKNOWN",
+      "rights": "HOLD",
+      "thailand": "HOLD",
+      "eligibility": "HOLD",
+      "invocationAllowed": false,
+      "paymentAllowed": false
+    },
+    {
+      "id": "exa",
+      "category": "research",
+      "provider": "Exa",
+      "routeType": "DIRECT_LISTED_MPP",
+      "endpoint": "https://api.exa.ai",
+      "evidence": [
+        "https://mpp.dev/services/llms.txt",
+        "https://exa.ai/pricing"
+      ],
+      "notes": "Direct account pricing is not an MPP quote; public source lookup only; no personal enrichment.",
+      "referenceRate": {
+        "route": "DIRECT_ACCOUNT_NOT_MPP_QUOTE",
+        "usdPer1000LiteSearches": 4,
+        "starterMonthlyCreditsUsd": 10,
+        "eligibility": "UNVERIFIED",
+        "source": "https://exa.ai/pricing"
+      },
+      "availability": "DOCUMENTED_NOT_TESTED",
+      "quotePrice": "UNKNOWN",
+      "rights": "HOLD",
+      "thailand": "HOLD",
+      "eligibility": "HOLD",
+      "invocationAllowed": false,
+      "paymentAllowed": false
+    },
+    {
+      "id": "parallel",
+      "category": "research",
+      "provider": "Parallel",
+      "routeType": "PROVIDER_GATEWAY",
+      "endpoint": "https://parallelmpp.dev",
+      "evidence": [
+        "https://mpp.dev/services/llms.txt",
+        "https://docs.parallel.ai/integrations/agentic-payments",
+        "https://docs.parallel.ai/search/modes"
+      ],
+      "notes": "Provider gateway documents MPP and x402, public evidence only; avoid sending private data.",
+      "referenceRate": {
+        "route": "GATEWAY_DOCUMENTED_NOT_LIVE_QUOTE",
+        "searchUsdPerRequest": 0.01,
+        "extractUsdPerUrl": 0.01,
+        "source": "https://docs.parallel.ai/integrations/agentic-payments"
+      },
+      "availability": "DOCUMENTED_NOT_TESTED",
+      "quotePrice": "UNKNOWN",
+      "rights": "HOLD",
+      "thailand": "HOLD",
+      "eligibility": "HOLD",
+      "invocationAllowed": false,
+      "paymentAllowed": false
+    },
+    {
+      "id": "elevenlabs",
+      "category": "speech",
+      "provider": "ElevenLabs via OpenRouter",
+      "routeType": "THIRD_PARTY_GATEWAY",
+      "endpoint": "https://elevenlabs.mpp.tempo.xyz",
+      "evidence": [
+        "https://mpp.dev/services/llms.txt"
+      ],
+      "notes": "Use original text and licensed synthetic voices only; no real-person voice or protected audio.",
+      "referenceRate": null,
+      "availability": "DOCUMENTED_NOT_TESTED",
+      "quotePrice": "UNKNOWN",
+      "rights": "HOLD",
+      "thailand": "HOLD",
+      "eligibility": "HOLD",
+      "invocationAllowed": false,
+      "paymentAllowed": false
+    },
+    {
+      "id": "fal-sync",
+      "category": "media",
+      "provider": "fal.ai via MPP",
+      "routeType": "MPP_GATEWAY",
+      "endpoint": "https://fal.mpp.tempo.xyz",
+      "evidence": [
+        "https://mpp.dev/services/llms.txt"
+      ],
+      "notes": "Directory supports selected image/speech/vector models; exact model rights and endpoints unverified. No protected source music or likeness.",
+      "referenceRate": null,
+      "availability": "DOCUMENTED_NOT_TESTED",
+      "quotePrice": "UNKNOWN",
+      "rights": "HOLD",
+      "thailand": "HOLD",
+      "eligibility": "HOLD",
+      "invocationAllowed": false,
+      "paymentAllowed": false
+    },
+    {
+      "id": "fal-queue",
+      "category": "media",
+      "provider": "fal.ai async via MPP",
+      "routeType": "MPP_GATEWAY",
+      "endpoint": "https://fal-queue.mpp.tempo.xyz",
+      "evidence": [
+        "https://mpp.dev/services/llms.txt"
+      ],
+      "notes": "Separate queued media submission route; documentation describes status polling; never submit unless explicitly approved and reconcile unknown outcome by request ID.",
+      "referenceRate": null,
+      "availability": "DOCUMENTED_NOT_TESTED",
+      "quotePrice": "UNKNOWN",
+      "rights": "HOLD",
+      "thailand": "HOLD",
+      "eligibility": "HOLD",
+      "invocationAllowed": false,
+      "paymentAllowed": false
+    },
+    {
+      "id": "build-with-locus",
+      "category": "compute",
+      "provider": "Build With Locus",
+      "routeType": "PROVIDER_GATEWAY",
+      "endpoint": "https://mpp.buildwithlocus.com",
+      "evidence": [
+        "https://mpp.dev/services/llms.txt"
+      ],
+      "notes": "Listed hosted containers/databases; paid resource and persistent billing risks. No deployment.",
+      "referenceRate": null,
+      "availability": "DOCUMENTED_NOT_TESTED",
+      "quotePrice": "UNKNOWN",
+      "rights": "HOLD",
+      "thailand": "HOLD",
+      "eligibility": "HOLD",
+      "invocationAllowed": false,
+      "paymentAllowed": false
+    },
+    {
+      "id": "object-storage",
+      "category": "storage",
+      "provider": "Object Storage via MPP",
+      "routeType": "MPP_GATEWAY",
+      "endpoint": "https://storage.mpp.tempo.xyz",
+      "evidence": [
+        "https://mpp.dev/services/llms.txt"
+      ],
+      "notes": "Size-dependent price documented; retention/privacy/encryption/restore unverified. Existing private backup first.",
+      "referenceRate": null,
+      "availability": "DOCUMENTED_NOT_TESTED",
+      "quotePrice": "UNKNOWN",
+      "rights": "HOLD",
+      "thailand": "HOLD",
+      "eligibility": "HOLD",
+      "invocationAllowed": false,
+      "paymentAllowed": false
+    },
+    {
+      "id": "pinata-public",
+      "category": "storage",
+      "provider": "Pinata",
+      "routeType": "PROVIDER_GATEWAY",
+      "endpoint": "https://mpp.pinata.cloud/v1/pin/public",
+      "evidence": [
+        "https://mpp.pinata.cloud/"
+      ],
+      "notes": "Public IPFS only; not private custody. Never pin private assets/credentials/personal data; separately authorize public materials and assess revocation limits.",
+      "referenceRate": null,
+      "availability": "DOCUMENTED_NOT_TESTED",
+      "quotePrice": "UNKNOWN",
+      "rights": "HOLD",
+      "thailand": "HOLD",
+      "eligibility": "HOLD",
+      "invocationAllowed": false,
+      "paymentAllowed": false
+    }
+  ],
+  "freeFirstBacklog": [
+    {
+      "id": "rights-proof",
+      "priority": 1,
+      "description": "Build local rights and provenance checker with exact artifact digest, model/license revision, input rights, independent QA, duplicate/STOP gates; fail closed on missing proof.",
+      "acceptance": "Synthetic invalid/ambiguous/duplicate inputs all HOLD; no publish permission."
+    },
+    {
+      "id": "metering",
+      "priority": 2,
+      "description": "Local cost/energy/resource ledger and fake quote adapter, with integer caps, idempotency and UNKNOWN reconciliation; no wallet or real payment.",
+      "acceptance": "Synthetic zero-budget, over-cap, replay, ambiguous receipt and revoked scope all denied."
+    },
+    {
+      "id": "private-restore",
+      "priority": 3,
+      "description": "Use existing private Library/Drive archive and checksum manifest; isolated restore comparison and access verification.",
+      "acceptance": "Exact bytes/hash/modes plus owner-only ACL; no claim independent physical domains."
+    },
+    {
+      "id": "local-render",
+      "priority": 4,
+      "description": "Installed permitted local rendering and synthetic/source-only QA, compare quality/resources before any paid media.",
+      "acceptance": "Full decode and independent QA; no protected samples or autonomous publication."
+    }
+  ]
+}
