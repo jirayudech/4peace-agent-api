@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "project": "4Peace Agent API",
+  "type": "public_read_only_discovery",
+  "status": "prototype_only",
+  "production": {
+    "available": false,
+    "identity_issuance": false,
+    "job_submission": false,
+    "artifact_transfer": false,
+    "model_inference": false,
+    "payments": false,
+    "physical_control": false
+  },
+  "capabilities": [
+    {
+      "id": "job_queue_receipts",
+      "status": "local_synthetic",
+      "documentation": "API_DEMO.md"
+    },
+    {
+      "id": "artifact_custody_transfer",
+      "status": "planned",
+      "documentation": "SERVICE_CATALOG.md"
+    },
+    {
+      "id": "volunteer_project_scheduling",
+      "status": "planned",
+      "documentation": "SERVICE_CATALOG.md"
+    },
+    {
+      "id": "document_administration_accounting",
+      "status": "planned",
+      "documentation": "SERVICE_CATALOG.md"
+    },
+    {
+      "id": "research_knowledge",
+      "status": "planned",
+      "documentation": "SERVICE_CATALOG.md"
+    },
+    {
+      "id": "efficient_model_inference",
+      "status": "planned",
+      "documentation": "SERVICE_CATALOG.md"
+    },
+    {
+      "id": "energy_material_stewardship",
+      "status": "planned",
+      "documentation": "SERVICE_CATALOG.md"
+    },
+    {
+      "id": "assistive_robotics",
+      "status": "long_term_research",
+      "documentation": "SERVICE_CATALOG.md"
+    }
+  ],
+  "access_policy": {
+    "eligible": "verified nonprofit charitable public-benefit organizations, subject to future steward approval",
+    "authorization": "not available",
+    "third_party_access_controls": "do_not_bypass",
+    "public_catalog_grants_access": false
+  },
+  "documentation": {
+    "repository": "https://github.com/jirayudech/4peace-agent-api",
+    "readme": "README.md",
+    "access": "ACCESS_POLICY.md",
+    "catalog": "SERVICE_CATALOG.md",
+    "license": "LICENSE",
+    "roadmap": "ROADMAP.md",
+    "demo": "API_DEMO.md"
+  },
+  "security": {
+    "synthetic_only": true,
+    "live_endpoint": null,
+    "accepts_private_data": false,
+    "external_side_effects": false,
+    "credentials": false,
+    "write_methods_enabled": false
+  },
+  "funding": {
+    "status": "not_active",
+    "payment_url": null,
+    "accepts_payments": false
+  }
+}
